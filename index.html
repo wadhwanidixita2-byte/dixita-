@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Love ✨</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Aurora Gradient Background -->
+  <div class="aurora-bg"></div>
+
+  <!-- Floating Bokeh Lights -->
+  <div class="bokeh-container">
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+  </div>
+
+  <!-- Rose Petals Falling -->
+  <div class="petals-container" id="petalsContainer"></div>
+
+  <!-- Floating Hearts (Your Original) -->
+  <div id="heart-container"></div>
+
+  <!-- Cursor Trail Canvas -->
+  <canvas id="cursorCanvas"></canvas>
+
+  <!-- Navigation Dots -->
+  <nav class="section-nav">
+    <ul>
+      <li><a href="#section1" class="active" data-section="1">
+        <span class="nav-tooltip">The Grand Entrance</span>
+      </a></li>
+      <li><a href="#section2" data-section="2">
+        <span class="nav-tooltip">Memory Timeline</span>
+      </a></li>
+      <li><a href="#section3" data-section="3">
+        <span class="nav-tooltip">Love Letter</span>
+      </a></li>
+      <!-- Add more sections as needed -->
+    </ul>
+  </nav>
+
+  <!-- Main Scroll Container -->
+  <main class="scroll-container">
+
+    <!-- SECTION 1: The Grand Entrance -->
+    <section id="section1" class="grand-entrance scroll-section">
+      <div class="content-wrapper">
+
+        <!-- Animated Title Reveal with Sparkles -->
+        <div class="title-container">
+          <div class="sparkle-wrapper">
+            <h1 class="romantic-title" id="nameTitle"></h1>
+            <div class="sparkles">
+              <span class="sparkle">✨</span>
+              <span class="sparkle">💖</span>
+              <span class="sparkle">✨</span>
+              <span class="sparkle">💝</span>
+              <span class="sparkle">✨</span>
+            </div>
+          </div>
+          <div class="subtitle-wrapper">
+            <p class="subtitle" id="subtitle"></p>
+          </div>
+        </div>
+
+        <!-- Countdown Timer with Glow -->
+        <div class="countdown-wrapper">
+          <h3 class="countdown-label">
+            <span class="heart-beat">💕</span>
+            Time Since Our Hearts Connected
+            <span class="heart-beat">💕</span>
+          </h3>
+          <div class="countdown-timer" id="countdown">
+            <div class="time-block">
+              <div class="time-value" data-value="years">0</div>
+              <div class="time-label">Years</div>
+            </div>
+            <div class="time-block">
+              <div class="time-value" data-value="months">0</div>
+              <div class="time-label">Months</div>
+            </div>
+            <div class="time-block">
+              <div class="time-value" data-value="days">0</div>
+              <div class="time-label">Days</div>
+            </div>
+            <div class="time-block">
+              <div class="time-value" data-value="hours">0</div>
+              <div class="time-label">Hours</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator with Animation -->
+        <div class="scroll-indicator" id="scrollIndicator">
+          <div class="scroll-heart">
+            <svg viewBox="0 0 50 50" width="35" height="35">
+              <path d="M25,10 C25,2 35,2 35,12 C35,17 30,23 25,28 C20,23 15,17 15,12 C15,2 25,2 25,10 Z" 
+                    fill="url(#heartGradient)" />
+              <defs>
+                <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#ff5e9c;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#c71585;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <p class="scroll-text">Scroll to explore our love story</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: Memory Timeline Gallery (Placeholder) -->
+    <!-- SECTION 2: MEMORY TIMELINE GALLERY - FULL VERSION -->
+<section id="section2" class="memory-timeline scroll-section">
+  <div class="content-wrapper">
+
+    <!-- Section Header -->
+    <div class="section-header fade-in-element">
+      <h2 class="section-title">Our Beautiful Journey</h2>
+      <p class="section-subtitle">Every moment with you is a treasure 💕</p>
+    </div>
+
+    <!-- Timeline Container -->
+    <div class="timeline-container">
+
+      <!-- Memory Item 1 -->
+      <div class="memory-item fade-in-element" data-aos-delay="100">
+        <div class="memory-date">
+          <span class="date-circle">📅</span>
+          <span class="date-text">February 22, 2025</span>
+        </div>
+        <div class="memory-content">
+          <div class="memory-photo-wrapper">
+            <div class="memory-photo photo-placeholder">
+              <img src="images/photo1.jpg" alt="First Meeting" onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'><span class=\'photo-icon\'>📸</span><p>First Meeting Photo</p></div>'">
+              <div class="photo-overlay">
+                <button class="zoom-btn" onclick="openPhotoModal(this)">🔍 View</button>
+              </div>
+            </div>
+            <div class="floating-hearts-photo">
+              <span>💕</span>
+              <span>💖</span>
+              <span>✨</span>
+            </div>
+          </div>
+          <div class="memory-text">
+            <h3 class="memory-title">The Day We Met</h3>
+            <p class="memory-description">
+              After one whole year of waiting, I finally met my person..All the screens, calls, and “I miss you” turned into real smiles.
+The distance disappeared the moment we stood together..
+Some waits are truly worth it..Distance ended for while & Story continued❤️
+            </p>
+            <div class="memory-tags">
+              <span class="tag">First Meeting</span>
+              <span class="tag">Love at First Sight</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Memory Item 2 (Reversed) -->
+      <div class="memory-item memory-item-reverse fade-in-element" data-aos-delay="200">
+        <div class="memory-date">
+          <span class="date-circle">💝</span>
+          <span class="date-text">February 27, 2025</span>
+        </div>
+        <div class="memory-content">
+          <div class="memory-text">
+            <h3 class="memory-title">Our First Date</h3>
+            <p class="memory-description">
+              Our kind of date:coffee and us!as we both love cappuccino 💕&the story begins with more and more coffee dates
+            </p>
+            <div class="memory-tags">
+              <span class="tag">First Date</span>
+              <span class="tag">Magical Evening</span>
+            </div>
+          </div>
+          <div class="memory-photo-wrapper">
+            <div class="memory-photo photo-placeholder">
+              <img src="images/photo2.jpg" alt="First Date" onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'><span class=\'photo-icon\'>❤️</span><p>First Date Photo</p></div>'">
+              <div class="photo-overlay">
+                <button class="zoom-btn" onclick="openPhotoModal(this)">🔍 View</button>
+              </div>
+            </div>
+            <div class="floating-hearts-photo">
+              <span>💕</span>
+              <span>💖</span>
+              <span>✨</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Memory Item 3 -->
+      <div class="memory-item fade-in-element" data-aos-delay="300">
+        <div class="memory-date">
+          <span class="date-circle">💑</span>
+          <span class="date-text">March 2, 2025</span>
+        </div>
+        <div class="memory-content">
+          <div class="memory-photo-wrapper">
+            <div class="memory-photo photo-placeholder">
+              <img src="images/photo3.jpg" alt="Special Moment" onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'><span class=\'photo-icon\'>💑</span><p>Special Moment Photo</p></div>'">
+              <div class="photo-overlay">
+                <button class="zoom-btn" onclick="openPhotoModal(this)">🔍 View</button>
+              </div>
+            </div>
+            <div class="floating-hearts-photo">
+              <span>💕</span>
+              <span>💖</span>
+              <span>✨</span>
+            </div>
+          </div>
+          <div class="memory-text">
+            <h3 class="memory-title">When I Said "I am Yours"</h3>
+            <p class="memory-description">
+              I smiled the whole time, but deep down I was scared of losing you And that day, I realised I can’t imagine choosing anyone else the date was little bit different with lot's of gossips and understanding each other!
+            </p>
+            <div class="memory-tags">
+              <span class="tag">Afraid of loosing</span>
+              <span class="tag">Forever Moment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Memory Item 4 (Reversed) -->
+      <div class="memory-item memory-item-reverse fade-in-element" data-aos-delay="400">
+        <div class="memory-date">
+          <span class="date-circle">🎉</span>
+          <span class="date-text">February 23, 2025</span>
+        </div>
+        <div class="memory-content">
+          <div class="memory-text">
+            <h3 class="memory-title">Our First Wish together</h3>
+            <p class="memory-description">
+              Before the distance began, we chose faith..In the quiet of the mandir, we promised to hold on, to trust, and to meet again. That date wasn’t the end, it was a beginning filled with hope!💕😊
+            </p>
+            <div class="memory-tags">
+              <span class="tag">Wishes</span>
+              <span class="tag">Together Forever</span>
+            </div>
+          </div>
+          <div class="memory-photo-wrapper">
+            <div class="memory-photo photo-placeholder">
+              <img src="images/photo4.jpg" alt="Celebration" onerror="this.parentElement.innerHTML='<div class=\'placeholder-img\'><span class=\'photo-icon\'>🎂</span><p>Celebration Photo</p></div>'">
+              <div class="photo-overlay">
+                <button class="zoom-btn" onclick="openPhotoModal(this)">🔍 View</button>
+              </div>
+            </div>
+            <div class="floating-hearts-photo">
+              <span>💕</span>
+              <span>💖</span>
+              <span>✨</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add More Memories Button -->
+      <div class="add-more-memories fade-in-element">
+        <p class="memories-count">And countless more beautiful moments... 💕</p>
+        <div class="timeline-heart">💖</div>
+      </div>
+
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <p class="scroll-text">Continue scrolling for more magic ✨</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Photo Modal (Full Screen View) -->
+<div class="photo-modal" id="photoModal">
+  <div class="modal-backdrop" onclick="closePhotoModal()"></div>
+  <div class="modal-photo-container">
+    <button class="modal-close" onclick="closePhotoModal()">✕</button>
+    <img src="" alt="Memory Photo" id="modalImage">
+    <div class="modal-caption" id="modalCaption"></div>
+    <div class="modal-navigation">
+      <button class="nav-prev" onclick="navigatePhoto(-1)">‹</button>
+      <button class="nav-next" onclick="navigatePhoto(1)">›</button>
+    </div>
+  </div>
+</div>
+    <!-- SECTION 3: Love Letter (Placeholder) -->
+    <!-- SECTION 3: LOVE LETTER ENVELOPE - UPDATED (OPENS DOWNWARD WITH NAV DOTS) -->
+<section id="section3" class="love-letter scroll-section">
+  <div class="content-wrapper">
+
+    <!-- Section Header -->
+    <div class="section-header fade-in-element">
+      <h2 class="section-title">A Letter From My Heart</h2>
+      <p class="section-subtitle">Words I've been saving just for you 💌</p>
+    </div>
+
+    <!-- Envelope Container -->
+    <div class="envelope-container fade-in-element">
+
+      <!-- Envelope Wrapper -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+
+        <!-- Hearts Floating Out -->
+        <div class="hearts-burst" id="heartsBurst">
+          <span class="burst-heart">💕</span>
+          <span class="burst-heart">💖</span>
+          <span class="burst-heart">💝</span>
+          <span class="burst-heart">💗</span>
+          <span class="burst-heart">✨</span>
+          <span class="burst-heart">💕</span>
+          <span class="burst-heart">💖</span>
+          <span class="burst-heart">✨</span>
+        </div>
+
+        <!-- Envelope -->
+        <div class="envelope" id="envelope">
+
+          <!-- Envelope Back -->
+          <div class="envelope-back">
+            <div class="envelope-back-inner"></div>
+          </div>
+
+          <!-- Envelope Flap (Opens DOWNWARD) -->
+          <div class="envelope-flap" id="envelopeFlap">
+            <div class="flap-inner">
+              <div class="wax-seal">
+                <span class="seal-icon">💖</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Letter Inside (Slides DOWN) -->
+          <div class="letter" id="letter">
+            <div class="letter-paper" id="letterPaper">
+
+              <!-- Letter Header -->
+              <div class="letter-header">
+                <div class="letter-date" id="currentDate">October 12, 2025</div>
+                <div class="letter-to">To My Dearest <span id="letterName">Love</span>,</div>
+              </div>
+
+              <!-- Letter Content (Typewriter Effect) -->
+              <div class="letter-content">
+                <p class="letter-paragraph" id="paragraph1" data-paragraph="1"></p>
+                <p class="letter-paragraph" id="paragraph2" data-paragraph="2"></p>
+                <p class="letter-paragraph" id="paragraph3" data-paragraph="3"></p>
+                <p class="letter-paragraph" id="paragraph4" data-paragraph="4"></p>
+              </div>
+
+              <!-- Letter Signature -->
+              <div class="letter-signature">
+                <p class="signature-line">Forever yours,</p>
+                <p class="signature-name">DIXITA 💕</p>
+              </div>
+
+              <!-- Decorative Elements -->
+              <div class="letter-decoration decoration-top-left">✨</div>
+              <div class="letter-decoration decoration-top-right">💝</div>
+              <div class="letter-decoration decoration-bottom-left">💖</div>
+              <div class="letter-decoration decoration-bottom-right">✨</div>
+
+            </div>
+
+            <!-- Letter Navigation Dots (NEW!) -->
+            <div class="letter-nav-dots" id="letterNavDots">
+              <div class="letter-nav-dot" data-target="paragraph1" data-label="Para 1"></div>
+              <div class="letter-nav-dot" data-target="paragraph2" data-label="Para 2"></div>
+              <div class="letter-nav-dot" data-target="paragraph3" data-label="Para 3"></div>
+              <div class="letter-nav-dot" data-target="paragraph4" data-label="Para 4"></div>
+            </div>
+          </div>
+
+          <!-- Envelope Front -->
+          <div class="envelope-front">
+            <div class="envelope-front-inner">
+              <div class="envelope-address">
+                <p class="address-to">To:</p>
+                <p class="address-name" id="envelopeName">Someone Special</p>
+                <div class="address-stamp">
+                  <span class="stamp-icon">💌</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Click Instructions -->
+        <div class="click-instruction" id="clickInstruction">
+          <p class="instruction-text">
+            <span class="instruction-icon">👆</span>
+            Click the envelope to open
+            <span class="instruction-icon">💌</span>
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Close Letter Button (After Opening) -->
+      <button class="close-letter-btn" id="closeLetterBtn">
+        <span>Close Letter</span>
+        <span class="btn-icon">✉️</span>
+      </button>
+
+    </div>
+
+    <!-- Background Music Control (Optional) -->
+    <div class="music-control fade-in-element" id="musicControl">
+      <button class="music-toggle" id="musicToggle">
+        <span class="music-icon playing">🎵</span>
+        <span class="music-text">Background Music</span>
+      </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <p class="scroll-text"></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Audio Element (Optional - Add your romantic song) -->
+<audio id="backgroundMusic" loop>
+  <source src="audio/romantic-music.mp3" type="audio/mpeg">
+</audio>
+  </main>
+
+  <!-- Beautiful Name Input Modal -->
+  <div class="modal-overlay" id="nameModal">
+    <div class="modal-content">
+      <div class="modal-decoration">
+        <div class="floating-hearts-modal">
+          <span>💖</span>
+          <span>💝</span>
+          <span>💗</span>
+          <span>💕</span>
+        </div>
+      </div>
+      <h2 class="modal-title">Enter your name Dear</h2>
+      <p class="modal-subtitle">✨ This beautiful wish only for my one and only ✨</p>
+      <div class="input-wrapper">
+        <input type="text" id="nameInput" placeholder="beautiful name..." maxlength="20">
+      </div>
+      <button id="submitName" class="magic-button">
+        <span class="button-text">Continue to Magic</span>
+        <span class="button-sparkle">✨</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
